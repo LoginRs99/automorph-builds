@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-11-30 15:13 UTC
+
+- **com.yazio.android** (`com-yazio-android-v26.47.2`) — Initial release (v26.47.2) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.47.2/com-yazio-android-26.47.2-arm64-v8a-morphe.apk)
+
 ## 2026-11-30 15:08 UTC
 
 - **com.poncle.vampiresurvivors** (`com-poncle-vampiresurvivors-v1.16.111`) — Initial release (v1.16.111) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.16.111/com-poncle-vampiresurvivors-1.16.111-arm64-v8a-morphe.apk)
