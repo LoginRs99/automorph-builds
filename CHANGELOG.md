@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-11-30 15:08 UTC
+
+- **com.poncle.vampiresurvivors** (`com-poncle-vampiresurvivors-v1.16.111`) — Initial release (v1.16.111) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.16.111/com-poncle-vampiresurvivors-1.16.111-arm64-v8a-morphe.apk)
+
 ## 2026-11-26 20:12 UTC
 
 - **Reddit** (`reddit-v2026.48.0`) — Rebuild of v2026.48.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.48.0/reddit-2026.48.0-arm64-v8a-morphe.apk)
