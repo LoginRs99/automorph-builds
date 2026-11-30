@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:08:14.204360+00:00",
+  "generated_at": "2026-11-30T15:13:16.056995+00:00",
   "repo": "LoginRs99/automorph-builds",
   "obtainium_export_url": "https://github.com/LoginRs99/automorph-builds/releases/download/automorph-config/obtainium-github-export.json",
   "apps": [
@@ -26,6 +26,32 @@
       "release_url": "https://github.com/LoginRs99/automorph-builds/releases/tag/com-poncle-vampiresurvivors-v1.16.111",
       "apk_url": "https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.16.111/com-poncle-vampiresurvivors-1.16.111-arm64-v8a-morphe.apk",
       "obtainium_add_url": "https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://app/%7B%22id%22%3A%22com.poncle.vampiresurvivors%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22com.poncle.vampiresurvivors%22%2C%22latestVersion%22%3A%221.16.111%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C-poncle%5C%5C%5C%5C-vampiresurvivors-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22com.poncle.vampiresurvivors%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22filterReleasesByRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C-poncle%5C%5C%5C%5C-vampiresurvivors-v%5C%22%7D%22%7D"
+    },
+    {
+      "slug": "com-yazio-android",
+      "name": "com.yazio.android",
+      "source_package": "com.yazio.android",
+      "patched_package": "com.yazio.android",
+      "version_name": "26.47.2",
+      "version_code": 611201527,
+      "arch": "arm64-v8a",
+      "min_sdk": 32,
+      "target_sdk": 36,
+      "size_bytes": 43733584,
+      "file_size": "41.71 MB",
+      "sha256": "f906ceac80d2cbc20210bd53fea494082d422e9300cc97a531c407b08af8ded2",
+      "cert_sha256": "97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a",
+      "morphe_version": "2.3.0",
+      "patch_count": 3,
+      "applied_patches": [
+        "Disable Pairip license check",
+        "Disable analytics",
+        "Unlock Premium"
+      ],
+      "tag": "com-yazio-android-v26.47.2",
+      "release_url": "https://github.com/LoginRs99/automorph-builds/releases/tag/com-yazio-android-v26.47.2",
+      "apk_url": "https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.47.2/com-yazio-android-26.47.2-arm64-v8a-morphe.apk",
+      "obtainium_add_url": "https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://app/%7B%22id%22%3A%22com.yazio.android%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22com.yazio.android%22%2C%22latestVersion%22%3A%2226.47.2%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C-yazio%5C%5C%5C%5C-android-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22com.yazio.android%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22filterReleasesByRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C-yazio%5C%5C%5C%5C-android-v%5C%22%7D%22%7D"
     },
     {
       "slug": "reddit",
