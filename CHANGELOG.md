@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-01 11:14 UTC
+
+- **Reddit** (`reddit-v2026.48.0`) — Initial release (v2026.48.0) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.48.0/reddit-2026.48.0-arm64-v8a-morphe.apk)
+
 ## 2026-12-01 11:04 UTC
 
 - **TikTok** (`tiktok-v48.0.4`) — 47.9.3 -> 48.0.4; +14 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.0.4/tiktok-48.0.4-arm64-v8a-morphe.apk)
