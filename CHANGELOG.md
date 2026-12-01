@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-01 11:04 UTC
+
+- **TikTok** (`tiktok-v48.0.4`) — 47.9.3 -> 48.0.4; +14 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.0.4/tiktok-48.0.4-arm64-v8a-morphe.apk)
+
 ## 2026-11-30 15:13 UTC
 
 - **com.yazio.android** (`com-yazio-android-v26.47.2`) — Initial release (v26.47.2) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.47.2/com-yazio-android-26.47.2-arm64-v8a-morphe.apk)
