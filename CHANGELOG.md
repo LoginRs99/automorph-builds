@@ -2,6 +2,11 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-03 09:51 UTC
+
+- **Spotify** (`spotify-v9.2.4.2644`) — Initial release (v9.2.4.2644) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/spotify-v9.2.4.2644/spotify-9.2.4.2644-arm64-v8a-morphe.apk)
+- **Reddit** (`reddit-v2026.48.0`) — Initial release (v2026.48.0) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.48.0/reddit-2026.48.0-arm64-v8a-morphe.apk)
+
 ## 2026-12-01 11:14 UTC
 
 - **Reddit** (`reddit-v2026.48.0`) — Initial release (v2026.48.0) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.48.0/reddit-2026.48.0-arm64-v8a-morphe.apk)
