@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-04 16:54 UTC
+
+- **YouTube** (`youtube-v21.47.483`) — Rebuild of v21.47.483; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
+
 ## 2026-12-04 16:53 UTC
 
 - **YouTube** (`youtube-v21.47.483`) — 21.30.216 -> 21.47.483; +4 / -1 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
