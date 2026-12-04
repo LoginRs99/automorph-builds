@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:06:21.728527+00:00",
+  "generated_at": "2026-12-04T17:10:39.544083+00:00",
   "repo": "LoginRs99/automorph-builds",
   "obtainium_export_url": "https://github.com/LoginRs99/automorph-builds/releases/download/automorph-config/obtainium-github-export.json",
   "apps": [
@@ -361,11 +361,11 @@
       "arch": "arm64-v8a",
       "min_sdk": 28,
       "target_sdk": 35,
-      "size_bytes": 224175828,
-      "file_size": "213.79 MB",
-      "sha256": "bdf9cae2e4d9ba591c21d934a07b5a85ca6941f2b54f8ee8dc00f586ac1aa777",
+      "size_bytes": 189218116,
+      "file_size": "180.45 MB",
+      "sha256": "bed45eed8354d58023efe117cbcabeb27c09ff94c8fe8aa672997062972fd040",
       "cert_sha256": "97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a",
-      "morphe_version": "2.3.0",
+      "morphe_version": "2.6.2",
       "patch_count": 69,
       "applied_patches": [
         "Add ability to copy media link",
