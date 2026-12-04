@@ -2,6 +2,14 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-04 17:42 UTC
+
+- **com.yazio.android** (`com-yazio-android-v26.47.2`) — Rebuild of v26.47.2; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.47.2/com-yazio-android-26.47.2-arm64-v8a-morphe.apk)
+- **Reddit** (`reddit-v2026.48.1`) — Rebuild of v2026.48.1; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.48.1/reddit-2026.48.1-arm64-v8a-morphe.apk)
+- **X** (`x-v12.19.1-release.0`) — Rebuild of v12.19.1-release.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-v12.19.1-release.0/x-12.19.1-release.0-arm64-v8a-morphe.apk)
+- **TikTok** (`tiktok-v48.0.4`) — Rebuild of v48.0.4; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.0.4/tiktok-48.0.4-arm64-v8a-morphe.apk)
+- **YouTube** (`youtube-v21.47.483`) — Rebuild of v21.47.483; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
+
 ## 2026-12-04 17:10 UTC
 
 - **X** (`x-v12.19.1-release.0`) — Rebuild of v12.19.1-release.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-v12.19.1-release.0/x-12.19.1-release.0-arm64-v8a-morphe.apk)
