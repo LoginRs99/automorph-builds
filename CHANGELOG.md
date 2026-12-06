@@ -2,6 +2,16 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-06 11:13 UTC
+
+- **Reddit** (`reddit-v2026.48.2`) — 2026.48.1 -> 2026.48.2; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.48.2/reddit-2026.48.2-arm64-v8a-morphe.apk)
+- **TikTok** (`tiktok-v48.1.3`) — 48.0.4 -> 48.1.3; +3 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.1.3/tiktok-48.1.3-arm64-v8a-morphe.apk)
+- **com.poncle.vampiresurvivors** (`com-poncle-vampiresurvivors-v1.16.111`) — Rebuild of v1.16.111; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.16.111/com-poncle-vampiresurvivors-1.16.111-arm64-v8a-morphe.apk)
+- **X** (`x-v12.19.1-release.0`) — Rebuild of v12.19.1-release.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-v12.19.1-release.0/x-12.19.1-release.0-arm64-v8a-morphe.apk)
+- **com.yazio.android** (`com-yazio-android-v26.47.2`) — Rebuild of v26.47.2; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.47.2/com-yazio-android-26.47.2-arm64-v8a-morphe.apk)
+- **YouTube** (`youtube-v21.47.483`) — Rebuild of v21.47.483; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
+- **ginlemon.flowerfree** (`ginlemon-flowerfree-v6.6-build-030`) — Rebuild of v6.6 build 030; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/ginlemon-flowerfree-v6.6-build-030/ginlemon-flowerfree-6.6-build-030-arm64-v8a-morphe.apk)
+
 ## 2026-12-05 11:01 UTC
 
 - **Reddit** (`reddit-v2026.48.1`) — Rebuild of v2026.48.1; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.48.1/reddit-2026.48.1-arm64-v8a-morphe.apk)
