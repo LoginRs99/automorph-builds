@@ -2,6 +2,17 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-08 21:45 UTC
+
+- **Reddit** (`reddit-v2026.49.0`) — 2026.48.2 -> 2026.49.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.49.0/reddit-2026.49.0-arm64-v8a-morphe.apk)
+- **X** (`x-v12.45.1-prod.01`) — Rebuild of v12.45.1-prod.01; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-v12.45.1-prod.01/x-12.45.1-prod.01-arm64-v8a-morphe.apk)
+- **TikTok** (`tiktok-v48.1.3`) — Rebuild of v48.1.3; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.1.3/tiktok-48.1.3-arm64-v8a-morphe.apk)
+- **com.poncle.vampiresurvivors** (`com-poncle-vampiresurvivors-v1.16.111`) — Rebuild of v1.16.111; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.16.111/com-poncle-vampiresurvivors-1.16.111-arm64-v8a-morphe.apk)
+- **com.yazio.android** (`com-yazio-android-v26.47.2`) — Rebuild of v26.47.2; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.47.2/com-yazio-android-26.47.2-arm64-v8a-morphe.apk)
+- **Spotify** (`spotify-v9.2.4.2644`) — Rebuild of v9.2.4.2644; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/spotify-v9.2.4.2644/spotify-9.2.4.2644-arm64-v8a-morphe.apk)
+- **YouTube** (`youtube-v21.47.483`) — Rebuild of v21.47.483; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
+- **ginlemon.flowerfree** (`ginlemon-flowerfree-v6.6-build-029`) — Rebuild of v6.6 build 029; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/ginlemon-flowerfree-v6.6-build-029/ginlemon-flowerfree-6.6-build-029-arm64-v8a-morphe.apk)
+
 ## 2026-12-08 21:37 UTC
 
 - **X** (`x-v12.45.1-prod.01`) — 12.19.1-release.0 -> 12.45.1-prod.01; +48 / -68 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-v12.45.1-prod.01/x-12.45.1-prod.01-arm64-v8a-morphe.apk)
