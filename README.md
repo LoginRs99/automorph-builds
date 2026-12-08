@@ -222,8 +222,8 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 | **Source Package** | `com.zhiliaoapp.musically` |
 | **Patched Package** | `com.zhiliaoapp.musically` |
 | **Version Code** | `2147483647` |
-| **Morphe Engine** | `2.6.2` |
-| **APK SHA-256** | `871f9045bc36f4ed6d4b0cbf6a97b480135562e46cceb1c07c105bf5d6fc78e8` |
+| **Morphe Engine** | `2.6.3` |
+| **APK SHA-256** | `e08be5304d55f3949b3dacf7437d2129d3de1ac3e53bda484250359a40565634` |
 | **Signing Cert SHA-256** | `97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a` |
 | **Patch Sources** | `https://github.com/SysAdminDoc/hushfeed` |
 
