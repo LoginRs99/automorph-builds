@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-08 22:18 UTC
+
+- **YouTube** (`youtube-v21.47.483`) — 21.45.82 -> 21.47.483; +21 / -2 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
+
 ## 2026-12-08 21:56 UTC
 
 - **TikTok** (`tiktok-v48.1.3`) — Rebuild of v48.1.3; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.1.3/tiktok-48.1.3-arm64-v8a-morphe.apk)
