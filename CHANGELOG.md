@@ -2,6 +2,12 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-09 10:53 UTC
+
+- **com.alibaba.aliexpresshd** (`com-alibaba-aliexpresshd-v8.180.1`) — Initial release (v8.180.1) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-alibaba-aliexpresshd-v8.180.1/com-alibaba-aliexpresshd-8.180.1-arm64-v8a-morphe.apk)
+- **Reddit** (`reddit-v2026.49.0`) — Initial release (v2026.49.0) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.49.0/reddit-2026.49.0-arm64-v8a-morphe.apk)
+- **YouTube** (`youtube-v21.47.483`) — 21.45.82 -> 21.47.483; +21 / -2 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
+
 ## 2026-12-08 22:18 UTC
 
 - **YouTube** (`youtube-v21.47.483`) — 21.45.82 -> 21.47.483; +21 / -2 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.47.483/youtube-21.47.483-arm64-v8a-morphe.apk)
