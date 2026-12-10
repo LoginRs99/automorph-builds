@@ -91,7 +91,7 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 | **Source Package** | `com.yazio.android` |
 | **Patched Package** | `com.yazio.android` |
 | **Version Code** | `611201527` |
-| **Morphe Engine** | `2.6.2` |
+| **Morphe Engine** | `2.6.3` |
 | **APK SHA-256** | `ee406310b8a7a3a84c6b6f02d995d8132c84a3c2854e9741b91ff27a890c57a0` |
 | **Signing Cert SHA-256** | `97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a` |
 | **Patch Sources** | `https://github.com/kondratjev/morphe-patches` |
