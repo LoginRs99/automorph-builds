@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-10 10:13 UTC
+
+- **X** (`x-v12.48.1-prod.01`) — 12.45.1-prod.01 -> 12.48.1-prod.01; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-v12.48.1-prod.01/x-12.48.1-prod.01-arm64-v8a-morphe.apk)
+
 ## 2026-12-10 09:30 UTC
 
 - **YouTube** (`youtube-v21.49.127-SECONDARY`) — 21.47.483 -> 21.49.127-SECONDARY; -131 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.49.127-SECONDARY/youtube-21.49.127-SECONDARY-arm64-v8a-morphe.apk)
