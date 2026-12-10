@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-10 20:38 UTC
+
+- **com.yazio.android** (`com-yazio-android-v26.49.0`) — 26.47.2 -> 26.49.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.49.0/com-yazio-android-26.49.0-arm64-v8a-morphe.apk)
+
 ## 2026-12-10 20:12 UTC
 
 - **com.alibaba.aliexpresshd** (`com-alibaba-aliexpresshd-v8.180.1`) — Rebuild of v8.180.1; +2 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-alibaba-aliexpresshd-v8.180.1/com-alibaba-aliexpresshd-8.180.1-arm64-v8a-morphe.apk)
