@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:33:56.919575+00:00",
+  "generated_at": "2026-12-10T20:11:04.065890+00:00",
   "repo": "LoginRs99/automorph-builds",
   "obtainium_export_url": "https://github.com/LoginRs99/automorph-builds/releases/download/automorph-config/obtainium-github-export.json",
   "apps": [
@@ -229,11 +229,11 @@
       "arch": "arm64-v8a",
       "min_sdk": 24,
       "target_sdk": 37,
-      "size_bytes": 119882952,
-      "file_size": "114.33 MB",
-      "sha256": "aed622bf932dc0e47ca7bd261e15ca442035bb756bb9c75ae262822c0218f6cd",
+      "size_bytes": 119968968,
+      "file_size": "114.41 MB",
+      "sha256": "7123459a7d65ec202c607411921b8ecfa681d93983ce54b51b73dc8462b5ad0d",
       "cert_sha256": "97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a",
-      "morphe_version": "2.6.2",
+      "morphe_version": "2.6.3",
       "patch_count": 7,
       "applied_patches": [
         "Clean sharing links",
