@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-10 20:12 UTC
+
+- **com.alibaba.aliexpresshd** (`com-alibaba-aliexpresshd-v8.180.1`) — Rebuild of v8.180.1; +2 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-alibaba-aliexpresshd-v8.180.1/com-alibaba-aliexpresshd-8.180.1-arm64-v8a-morphe.apk)
+
 ## 2026-12-10 20:11 UTC
 
 - **Spotify** (`spotify-v9.2.4.2644`) — Rebuild of v9.2.4.2644; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/spotify-v9.2.4.2644/spotify-9.2.4.2644-arm64-v8a-morphe.apk)
