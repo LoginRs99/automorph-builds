@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:15:28.548985+00:00",
+  "generated_at": "2026-12-10T20:22:34.212339+00:00",
   "repo": "LoginRs99/automorph-builds",
   "obtainium_export_url": "https://github.com/LoginRs99/automorph-builds/releases/download/automorph-config/obtainium-github-export.json",
   "apps": [
@@ -52,7 +52,7 @@
       "file_size": "1.16 GB",
       "sha256": "1c539a60d4dabd38e30c6b93f7470b660cddff2c4942ddcfb7a260340e918352",
       "cert_sha256": "97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a",
-      "morphe_version": "2.6.2",
+      "morphe_version": "2.6.3",
       "patch_count": 1,
       "applied_patches": [
         "Unlock all DLC"
