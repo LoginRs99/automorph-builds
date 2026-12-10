@@ -74,7 +74,7 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 | **Source Package** | `com.poncle.vampiresurvivors` |
 | **Patched Package** | `com.poncle.vampiresurvivors` |
 | **Version Code** | `64959276` |
-| **Morphe Engine** | `2.6.2` |
+| **Morphe Engine** | `2.6.3` |
 | **APK SHA-256** | `1c539a60d4dabd38e30c6b93f7470b660cddff2c4942ddcfb7a260340e918352` |
 | **Signing Cert SHA-256** | `97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a` |
 | **Patch Sources** | `https://github.com/FoxxoOwO/foxxo-patches` |
