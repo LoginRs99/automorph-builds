@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:11:04.065890+00:00",
+  "generated_at": "2026-12-10T20:12:38.600013+00:00",
   "repo": "LoginRs99/automorph-builds",
   "obtainium_export_url": "https://github.com/LoginRs99/automorph-builds/releases/download/automorph-config/obtainium-github-export.json",
   "apps": [
@@ -13,12 +13,12 @@
       "arch": "arm64-v8a",
       "min_sdk": 21,
       "target_sdk": 36,
-      "size_bytes": 42326544,
-      "file_size": "40.37 MB",
-      "sha256": "37a8eb7c04756fed06b1479f5e44853f7cb5f14b3bc1989c02715e93db8e5d7e",
+      "size_bytes": 42352376,
+      "file_size": "40.39 MB",
+      "sha256": "84093f269d53864f207be30489c37345d08dc0c661eb26683f72e01fe41ec1e3",
       "cert_sha256": "97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a",
       "morphe_version": "2.6.3",
-      "patch_count": 10,
+      "patch_count": 12,
       "applied_patches": [
         "Collect daily coins",
         "Disable analytics",
@@ -26,6 +26,8 @@
         "Enable image saving",
         "Fix dark mode",
         "GmsCore support",
+        "Hide navigation buttons",
+        "Remove bundle deals",
         "Remove promotional popups",
         "Remove sponsored items",
         "Skip splash promotions",
