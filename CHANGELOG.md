@@ -2,6 +2,11 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-13 11:03 UTC
+
+- **TikTok** (`tiktok-v48.2.1`) — 48.1.3 -> 48.2.1; +1 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.2.1/tiktok-48.2.1-arm64-v8a-morphe.apk)
+- **com.alibaba.aliexpresshd** (`com-alibaba-aliexpresshd-v8.180.6`) — 8.180.1 -> 8.180.6; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-alibaba-aliexpresshd-v8.180.6/com-alibaba-aliexpresshd-8.180.6-arm64-v8a-morphe.apk)
+
 ## 2026-12-10 20:38 UTC
 
 - **com.yazio.android** (`com-yazio-android-v26.49.0`) — 26.47.2 -> 26.49.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.49.0/com-yazio-android-26.49.0-arm64-v8a-morphe.apk)
