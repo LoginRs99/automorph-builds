@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:04:00.704629+00:00",
+  "generated_at": "2026-12-16T11:09:02.285575+00:00",
   "repo": "LoginRs99/automorph-builds",
   "obtainium_export_url": "https://github.com/LoginRs99/automorph-builds/releases/download/automorph-config/obtainium-github-export.json",
   "apps": [
@@ -43,24 +43,24 @@
       "name": "com.poncle.vampiresurvivors",
       "source_package": "com.poncle.vampiresurvivors",
       "patched_package": "com.poncle.vampiresurvivors",
-      "version_name": "1.16.111",
-      "version_code": 64959276,
+      "version_name": "1.17.121",
+      "version_code": 64959628,
       "arch": "arm64-v8a",
-      "min_sdk": 24,
-      "target_sdk": 35,
-      "size_bytes": 1249960346,
-      "file_size": "1.16 GB",
-      "sha256": "1c539a60d4dabd38e30c6b93f7470b660cddff2c4942ddcfb7a260340e918352",
+      "min_sdk": 32,
+      "target_sdk": 36,
+      "size_bytes": 1286674169,
+      "file_size": "1.20 GB",
+      "sha256": "8d0501f8c0e2b4ae9a4ffc021e491e2f5e9191dec334e6f8ee76a6172c520ab1",
       "cert_sha256": "97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a",
       "morphe_version": "2.6.3",
       "patch_count": 1,
       "applied_patches": [
         "Unlock all DLC"
       ],
-      "tag": "com-poncle-vampiresurvivors-v1.16.111",
-      "release_url": "https://github.com/LoginRs99/automorph-builds/releases/tag/com-poncle-vampiresurvivors-v1.16.111",
-      "apk_url": "https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.16.111/com-poncle-vampiresurvivors-1.16.111-arm64-v8a-morphe.apk",
-      "obtainium_add_url": "https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.poncle.vampiresurvivors%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22Vampire%20Survivors%22%2C%22latestVersion%22%3A%221.16.111%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C.poncle%5C%5C%5C%5C.vampiresurvivors%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C-poncle%5C%5C%5C%5C-vampiresurvivors-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22Vampire%20Survivors%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D"
+      "tag": "com-poncle-vampiresurvivors-v1.17.121",
+      "release_url": "https://github.com/LoginRs99/automorph-builds/releases/tag/com-poncle-vampiresurvivors-v1.17.121",
+      "apk_url": "https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.17.121/com-poncle-vampiresurvivors-1.17.121-arm64-v8a-morphe.apk",
+      "obtainium_add_url": "https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.poncle.vampiresurvivors%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22Vampire%20Survivors%22%2C%22latestVersion%22%3A%221.17.121%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C.poncle%5C%5C%5C%5C.vampiresurvivors%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Ecom%5C%5C%5C%5C-poncle%5C%5C%5C%5C-vampiresurvivors-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22Vampire%20Survivors%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D"
     },
     {
       "slug": "com-yazio-android",
