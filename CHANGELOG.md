@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-16 11:08 UTC
+
+- **com.poncle.vampiresurvivors** (`com-poncle-vampiresurvivors-v1.17.121`) — 1.16.111 -> 1.17.121; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.17.121/com-poncle-vampiresurvivors-1.17.121-arm64-v8a-morphe.apk)
+
 ## 2026-12-13 11:03 UTC
 
 - **TikTok** (`tiktok-v48.2.1`) — 48.1.3 -> 48.2.1; +1 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.2.1/tiktok-48.2.1-arm64-v8a-morphe.apk)
