@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-20 11:05 UTC
+
+- **com.yazio.android** (`com-yazio-android-v26.50.4`) — 26.49.0 -> 26.50.4; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.50.4/com-yazio-android-26.50.4-arm64-v8a-morphe.apk)
+
 ## 2026-12-16 11:08 UTC
 
 - **com.poncle.vampiresurvivors** (`com-poncle-vampiresurvivors-v1.17.121`) — 1.16.111 -> 1.17.121; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-poncle-vampiresurvivors-v1.17.121/com-poncle-vampiresurvivors-1.17.121-arm64-v8a-morphe.apk)
@@ -307,7 +311,3 @@ Automated release history for patched APKs.
 ## 2026-11-26 14:26 UTC
 
 - **com.twitter.android** (`x-lg-v12.19.1-release.0`) — 12.38.1-prod.01 -> 12.19.1-release.0; +69 / -47 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-lg-v12.19.1-release.0/x-lg-12.19.1-release.0-arm64-v8a-morphe.apk)
-
-## 2026-11-26 12:44 UTC
-
-- **X LG** (`x-lg-v12.38.1-prod.01`) — Rebuild of v12.38.1-prod.01; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-lg-v12.38.1-prod.01/x-lg-12.38.1-prod.01-arm64-v8a-morphe.apk)
