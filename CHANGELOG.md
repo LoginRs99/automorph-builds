@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-20 12:55 UTC
+
+- **yqtrack.app** (`yqtrack-app-v3.1.6988`) — Initial release (v3.1.6988) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/yqtrack-app-v3.1.6988/yqtrack-app-3.1.6988-arm64-v8a-morphe.apk)
+
 ## 2026-12-20 11:05 UTC
 
 - **com.yazio.android** (`com-yazio-android-v26.50.4`) — 26.49.0 -> 26.50.4; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-yazio-android-v26.50.4/com-yazio-android-26.50.4-arm64-v8a-morphe.apk)
@@ -307,7 +311,3 @@ Automated release history for patched APKs.
 - **YouTube LG** (`youtube-lg-v21.45.82`) — Rebuild of v21.45.82; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-lg-v21.45.82/youtube-lg-21.45.82-arm64-v8a-morphe.apk)
 - **com.reddit.frontpage** (`com-reddit-frontpage-v2026.45.0`) — Rebuild of v2026.45.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-reddit-frontpage-v2026.45.0/com-reddit-frontpage-2026.45.0-arm64-v8a-morphe.apk)
 - **X LG** (`x-lg-v12.38.1-prod.01`) — 12.19.1-release.0 -> 12.38.1-prod.01; +47 / -69 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-lg-v12.38.1-prod.01/x-lg-12.38.1-prod.01-arm64-v8a-morphe.apk)
-
-## 2026-11-26 14:26 UTC
-
-- **com.twitter.android** (`x-lg-v12.19.1-release.0`) — 12.38.1-prod.01 -> 12.19.1-release.0; +69 / -47 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-lg-v12.19.1-release.0/x-lg-12.19.1-release.0-arm64-v8a-morphe.apk)
