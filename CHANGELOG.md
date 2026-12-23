@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-23 11:04 UTC
+
+- **TikTok** (`tiktok-v48.3.3`) — 48.2.1 -> 48.3.3; +3 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.3.3/tiktok-48.3.3-arm64-v8a-morphe.apk)
+
 ## 2026-12-20 12:55 UTC
 
 - **yqtrack.app** (`yqtrack-app-v3.1.6988`) — Initial release (v3.1.6988) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/yqtrack-app-v3.1.6988/yqtrack-app-3.1.6988-arm64-v8a-morphe.apk)
@@ -304,10 +308,3 @@ Automated release history for patched APKs.
 - **YouTube LG** (`youtube-lg-v21.45.82`) — Rebuild of v21.45.82; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-lg-v21.45.82/youtube-lg-21.45.82-arm64-v8a-morphe.apk)
 - **com.reddit.frontpage** (`com-reddit-frontpage-v2026.45.0`) — Rebuild of v2026.45.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-reddit-frontpage-v2026.45.0/com-reddit-frontpage-2026.45.0-arm64-v8a-morphe.apk)
 - **X LG** (`x-lg-v12.38.1-prod.01`) — Rebuild of v12.38.1-prod.01; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-lg-v12.38.1-prod.01/x-lg-12.38.1-prod.01-arm64-v8a-morphe.apk)
-
-## 2026-11-26 14:40 UTC
-
-- **com.zhiliaoapp.musically** (`com-zhiliaoapp-musically-v47.9.3`) — Rebuild of v47.9.3; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-zhiliaoapp-musically-v47.9.3/com-zhiliaoapp-musically-47.9.3-arm64-v8a-morphe.apk)
-- **YouTube LG** (`youtube-lg-v21.45.82`) — Rebuild of v21.45.82; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-lg-v21.45.82/youtube-lg-21.45.82-arm64-v8a-morphe.apk)
-- **com.reddit.frontpage** (`com-reddit-frontpage-v2026.45.0`) — Rebuild of v2026.45.0; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/com-reddit-frontpage-v2026.45.0/com-reddit-frontpage-2026.45.0-arm64-v8a-morphe.apk)
-- **X LG** (`x-lg-v12.38.1-prod.01`) — 12.19.1-release.0 -> 12.38.1-prod.01; +47 / -69 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-lg-v12.38.1-prod.01/x-lg-12.38.1-prod.01-arm64-v8a-morphe.apk)
