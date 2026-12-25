@@ -2,6 +2,10 @@
 
 Automated release history for patched APKs.
 
+## 2026-12-25 23:24 UTC
+
+- **Reddit** (`reddit-v2026.40.0`) — Rebuild of v2026.40.0; +21 / -2 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.40.0/reddit-2026.40.0-arm64-v8a-morphe.apk)
+
 ## 2026-12-25 23:23 UTC
 
 - **TikTok** (`tiktok-v48.3.3`) — Rebuild of v48.3.3; +2 patch(es) — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.3.3/tiktok-48.3.3-arm64-v8a-morphe.apk)
@@ -299,8 +303,4 @@ Automated release history for patched APKs.
 ## 2026-11-26 20:05 UTC
 
 - **YouTube** (`youtube-v21.30.216`) — Rebuild of v21.30.216; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.30.216/youtube-21.30.216-arm64-v8a-morphe.apk)
-- **TikTok** (`tiktok-v47.9.3`) — Rebuild of v47.9.3; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v47.9.3/tiktok-47.9.3-arm64-v8a-morphe.apk)
-
-## 2026-11-26 19:59 UTC
-
 - **TikTok** (`tiktok-v47.9.3`) — Rebuild of v47.9.3; no patch changes — [Download APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v47.9.3/tiktok-47.9.3-arm64-v8a-morphe.apk)
