@@ -33,7 +33,7 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 | **Reddit** (`reddit`) | `v2026.40.0` | 68.94 MB | API 32–36 | 83 | 2026-12-10 | **[⬇ APK](https://github.com/LoginRs99/automorph-builds/releases/download/reddit-v2026.40.0/reddit-2026.40.0-arm64-v8a-morphe.apk)** · **[📲 Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.reddit.frontpage%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22Reddit%22%2C%22latestVersion%22%3A%222026.40.0%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5EReddit%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Ereddit-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22Reddit%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D)** |
 | **TikTok** (`tiktok`) | `v48.3.3` | 239.26 MB | API 23–36 | 146 | 2026-12-23 | **[⬇ APK](https://github.com/LoginRs99/automorph-builds/releases/download/tiktok-v48.3.3/tiktok-48.3.3-arm64-v8a-morphe.apk)** · **[📲 Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.zhiliaoapp.musically%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22TikTok%22%2C%22latestVersion%22%3A%2248.3.3%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5ETikTok%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Etiktok-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22TikTok%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D)** |
 | **X** (`x`) | `v12.53.0-prod.01` | 134.61 MB | API 32–36 | 51 | 2026-12-25 | **[⬇ APK](https://github.com/LoginRs99/automorph-builds/releases/download/x-v12.53.0-prod.01/x-12.53.0-prod.01-arm64-v8a-morphe.apk)** · **[📲 Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.twitter.android%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22X%22%2C%22latestVersion%22%3A%2212.53.0-prod.01%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5EX%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Ex-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22X%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D)** |
-| **YouTube** (`youtube`) | `v21.35.448` | 128.70 MB | API 32–37 | 132 | 2026-12-10 | **[⬇ APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.35.448/youtube-21.35.448-arm64-v8a-morphe.apk)** · **[📲 Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22YoutubeAPP.fixedname%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22YouTube%22%2C%22latestVersion%22%3A%2221.35.448%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5EYouTube%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Eyoutube-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22YouTube%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D)** |
+| **YouTube** (`youtube`) | `v21.35.448` | 132.51 MB | API 32–37 | 146 | 2026-12-25 | **[⬇ APK](https://github.com/LoginRs99/automorph-builds/releases/download/youtube-v21.35.448/youtube-21.35.448-arm64-v8a-morphe.apk)** · **[📲 Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.morphe.YoutubeAPP.fixedname%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22YouTube%22%2C%22latestVersion%22%3A%2221.35.448%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5EYouTube%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Eyoutube-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22YouTube%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D)** |
 | **yqtrack.app** (`yqtrack-app`) | `v3.1.6988` | 69.32 MB | API 24–36 | 1 | 2026-12-20 | **[⬇ APK](https://github.com/LoginRs99/automorph-builds/releases/download/yqtrack-app-v3.1.6988/yqtrack-app-3.1.6988-arm64-v8a-morphe.apk)** · **[📲 Add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22yqtrack.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLoginRs99%2Fautomorph-builds%22%2C%22author%22%3A%22LoginRs99%22%2C%22name%22%3A%22yqtrack.app%22%2C%22latestVersion%22%3A%223.1.6988%22%2C%22preferredApkIndex%22%3A0%2C%22overrideSource%22%3A%22GitHub%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3A%20false%2C%20%5C%22fallbackToOlderReleases%5C%22%3A%20true%2C%20%5C%22filterReleaseTitlesByRegEx%5C%22%3A%20%5C%22%5Eyqtrack%5C%5C%5C%5C.app%20v%5C%22%2C%20%5C%22filterReleaseNotesByRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22verifyLatestTag%5C%22%3A%20false%2C%20%5C%22dontSortReleasesList%5C%22%3A%20false%2C%20%5C%22useLatestAssetDateAsReleaseDate%5C%22%3A%20false%2C%20%5C%22releaseTitleAsVersion%5C%22%3A%20false%2C%20%5C%22trackOnly%5C%22%3A%20false%2C%20%5C%22versionExtractionRegEx%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22matchGroupToUse%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22versionDetection%5C%22%3A%20true%2C%20%5C%22releaseDateAsVersion%5C%22%3A%20false%2C%20%5C%22useVersionCodeAsOSVersion%5C%22%3A%20false%2C%20%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5Eyqtrack%5C%5C%5C%5C-app-.%2A%5C%5C%5C%5C.apk%24%5C%22%2C%20%5C%22invertAPKFilter%5C%22%3A%20false%2C%20%5C%22autoApkFilterByArch%5C%22%3A%20true%2C%20%5C%22appName%5C%22%3A%20%5C%22yqtrack.app%5C%22%2C%20%5C%22shizukuPretendToBeGooglePlay%5C%22%3A%20false%2C%20%5C%22allowInsecure%5C%22%3A%20false%2C%20%5C%22exemptFromBackgroundUpdates%5C%22%3A%20false%2C%20%5C%22skipUpdateNotifications%5C%22%3A%20false%2C%20%5C%22about%5C%22%3A%20%5C%22%5C%22%2C%20%5C%22refreshBeforeDownload%5C%22%3A%20false%2C%20%5C%22updateHealthFilteredReleases%5C%22%3A%20%5C%22off%5C%22%7D%22%7D)** |
 
 ## Expandable App Cards
@@ -433,19 +433,20 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 
 </details>
 
-<details><summary><strong>YouTube</strong> (<code>YoutubeAPP.fixedname</code> — v21.35.448)</summary>
+<details><summary><strong>YouTube</strong> (<code>app.morphe.YoutubeAPP.fixedname</code> — v21.35.448)</summary>
 
 | Property | Value |
 | --- | --- |
 | **Source Package** | `com.google.android.youtube` |
-| **Patched Package** | `YoutubeAPP.fixedname` |
+| **Patched Package** | `app.morphe.YoutubeAPP.fixedname` |
 | **Version Code** | `2147483647` |
-| **Morphe Engine** | `2.6.3` |
-| **APK SHA-256** | `4308581ca9db9cb06974ead24e540d2a44b3ad4b3ea7716f37a1cabf6f71f452` |
+| **Morphe Engine** | `2.8.0` |
+| **APK SHA-256** | `be0554c8527726e4211f81baea4496730d9ebef260a6c3b92dbfbe96cb0a0b58` |
 | **Signing Cert SHA-256** | `97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a` |
 | **Patch Sources** | `https://github.com/MorpheApp/morphe-patches` |
 
 **Applied Patches:**
+- AI channel filter
 - Add to queue
 - Ambient mode
 - Android Auto parked app mode
@@ -470,6 +471,7 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Custom branding
 - Custom font
 - Custom player overlay opacity
+- Daily video limit
 - DeArrow
 - Disable DRC audio
 - Disable Play Store updates
@@ -483,10 +485,12 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Disable layout updates
 - Disable player popup panels
 - Disable playlist autoplay
+- Disable post history
 - Disable rolling number animations
 - Disable scrolling speed limit
 - Disable sign in to TV popup
 - Disable video codecs
+- Discord Rich Presence
 - Double tap to seek
 - Download post images
 - Downloads
@@ -503,7 +507,8 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Fullscreen video scale
 - Ghost mode
 - Glass menus
-- GmsCore support
+- Glass player control buttons
+- Glass thumbnail badges
 - Hide Shorts components
 - Hide ads
 - Hide autoplay preview
@@ -511,6 +516,7 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Hide end screen suggested video
 - Hide info cards
 - Hide layout components
+- Hide music playlists
 - Hide player flyout menu components
 - Hide player overlay buttons
 - Hide related video overlay
@@ -519,10 +525,13 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Hide timestamp
 - Hide video action buttons
 - Hold gesture
+- Keyboard shortcuts
+- Liquid glass
 - Loop count
 - Loop video
 - Mark as watched
 - Media notification controls
+- MicroG support
 - Miniplayer
 - Mute button
 - Navigation bar
@@ -542,14 +551,16 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Playback speed
 - Player icon style
 - Playlist button
+- Playlist cleanup
 - Playlist improvements
 - Playlist search
-- PoToken provider
 - Reload video
 - Remember live stream playback position
 - Remove background playback restrictions
 - Remove viewer discretion dialog
 - Replay slower button
+- Restore home feed
+- Restore old YouTube font
 - Restore original titles
 - Return YouTube Dislike
 - Return YouTube Username
@@ -558,11 +569,13 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Save to Watch later
 - Seekbar
 - Series tracking
+- Settings assistant
 - Settings menu filter
 - Shorts action buttons
 - Shorts autoplay
 - Shorts icon style
 - Skip silence
+- Sleep timer button
 - Snackbar
 - SponsorBlock
 - Spoof app version
@@ -573,6 +586,7 @@ Automated Android APK builds patched locally with **AutoMorph** & **Morphe Deskt
 - Translate live chat
 - Translate posts
 - Ungroup notifications
+- Video bookmarks
 - Video delay
 - Video effects
 - Video quality
