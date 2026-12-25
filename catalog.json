@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:24:14.901226+00:00",
+  "generated_at": "2026-12-25T23:25:13.735922+00:00",
   "repo": "LoginRs99/automorph-builds",
   "obtainium_export_url": "https://github.com/LoginRs99/automorph-builds/releases/download/automorph-config/obtainium-github-export.json",
   "apps": [
@@ -53,7 +53,7 @@
       "file_size": "49.25 MB",
       "sha256": "1518f2904c130b04e884cf9a442e2c55f0ddc327dc7a1c6911ef0ead9b3dd7f5",
       "cert_sha256": "97c5c6b996e6e589bb8d0ad097587395637c1d05e5b1c15467f08b1fa78aad3a",
-      "morphe_version": "2.6.3",
+      "morphe_version": "2.8.0",
       "patch_count": 3,
       "applied_patches": [
         "Disable Pairip license check",
